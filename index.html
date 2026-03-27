@@ -1,0 +1,216 @@
+{\rtf1\fbidis\ansi\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil\fcharset178 Calibri;}{\f2\fnil Calibri;}{\f3\fnil\fcharset1 Segoe UI Emoji;}{\f4\fnil\fcharset1 Segoe UI Symbol;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\ltrpar\sa200\sl276\slmult1\f0\fs22\lang12\par
+\par
+\f1\rtlch\lang5121\'ca\'e3\'c7\'e3\'a1 \'e1\'de\'cf \'de\'e3\'ca \'c8\'cd\'d0\'dd \'d2\'d1 "\'c7\'d6\'db\'d8\'ed \'e5\'e4\'c7 \'e1\'de\'c8\'d6\'ca\'ed" \'e6\'c3\'ed \'df\'e6\'cf \'c8\'d1\'e3\'cc\'ed \'e3\'d1\'ca\'c8\'d8 \'c8\'e5\'a1 \'e1\'ed\'c8\'de\'ec \'c7\'e1\'e3\'e6\'de\'da \'da\'c8\'c7\'d1\'c9 \'da\'e4 \'d5\'dd\'cd\'c9 \'d4\'df\'d1 \'e5\'c7\'cf\'c6\'c9 \'e6\'cc\'e3\'ed\'e1\'c9 \'ca\'da\'d1\'d6 \'d1\'d3\'c7\'e1\'ca\'df \'e1\'e4\'cf\'ec \'c8\'d4\'df\'e1 \'c3\'e4\'ed\'de\f0\ltrch\lang1036 .\par
+\par
+\f1\rtlch\lang5121\'c5\'e1\'ed\'df \'c7\'e1\'df\'e6\'cf \'c7\'e1\'e4\'e5\'c7\'c6\'ed\f0\ltrch\lang1036 :\par
+\par
+```html\par
+<!DOCTYPE html>\par
+<html lang="ar" dir="rtl">\par
+<head>\par
+    <meta charset="UTF-\f1\rtlch\lang5121 8\f0\ltrch\lang1036 ">\par
+    <meta name="viewport" content="width=device-width, initial-scale=\f1\rtlch\lang5121 1.0\f0\ltrch\lang1036 ">\par
+    <title>\f1\rtlch\lang5121\'d4\'df\'d1\'c7\'f0 \'ed\'c7 \'e4\'cf\'ec\f2\ltrch  \f3\u10084?\u-497?\f0\lang1033 </title>\par
+    <!-- \f1\rtlch\lang5121\'ce\'d8 \'da\'d1\'c8\'ed \'cc\'e3\'ed\'e1\f0\ltrch\lang1036  -->\par
+    <link href="https://fonts.googleapis.com/css\f1\rtlch\lang5121 2\f0\ltrch\lang1036 ?family=Tajawal:wght@\f1\rtlch\lang5121 300\f0\ltrch\lang1036 ;\f1\rtlch\lang5121 500\f0\ltrch\lang1036 ;\f1\rtlch\lang5121 800\f0\ltrch\lang1036 &display=swap" rel="stylesheet">\par
+    \par
+    <style>\par
+        /* \f1\rtlch\lang5121\'c5\'da\'cf\'c7\'cf\'c7\'ca \'c7\'e1\'d5\'dd\'cd\'c9 \'c7\'e1\'da\'c7\'e3\'c9\f0\ltrch\lang1036  */\par
+        * \{\par
+            margin: \f1\rtlch\lang5121 0\f0\ltrch\lang1036 ;\par
+            padding: \f1\rtlch\lang5121 0\f0\ltrch\lang1036 ;\par
+            box-sizing: border-box;\par
+        \}\par
+\par
+        body \{\par
+            font-family: 'Tajawal', sans-serif;\par
+            background: linear-gradient(\f1\rtlch\lang5121 135\f0\ltrch\lang1036 deg, #fff\f1\rtlch\lang5121 0\f0\ltrch\lang1036 f\f1\rtlch\lang5121 5 0\f0\ltrch\lang1036 %, #ffe\f1\rtlch\lang5121 4\f0\ltrch\lang1036 e\f1\rtlch\lang5121 1 100\f0\ltrch\lang1036 %);\par
+            color: #\f1\rtlch\lang5121 555\f0\ltrch\lang1036 ;\par
+            line-height: \f1\rtlch\lang5121 1.8\f0\ltrch\lang1036 ;\par
+            overflow-x: hidden;\par
+            min-height: \f1\rtlch\lang5121 100\f0\ltrch\lang1036 vh;\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'ce\'e1\'dd\'ed\'c9 \'e3\'ca\'cd\'d1\'df\'c9 \'e1\'d8\'ed\'dd\'c9\f0\ltrch\lang1036  */\par
+        .bg-shapes \{\par
+            position: fixed;\par
+            top: \f1\rtlch\lang5121 0\f0\ltrch\lang1036 ;\par
+            left: \f1\rtlch\lang5121 0\f0\ltrch\lang1036 ;\par
+            width: \f1\rtlch\lang5121 100\f0\ltrch\lang1036 %;\par
+            height: \f1\rtlch\lang5121 100\f0\ltrch\lang1036 %;\par
+            z-index: -\f1\rtlch\lang5121 1\f0\ltrch\lang1036 ;\par
+            overflow: hidden;\par
+        \}\par
+        \par
+        .shape \{\par
+            position: absolute;\par
+            border-radius: \f1\rtlch\lang5121 50\f0\ltrch\lang1036 %;\par
+            background: rgba(\f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 182\f0\ltrch\lang1036 , \f1\rtlch\lang5121 193\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0.3\f0\ltrch\lang1036 );\par
+            animation: float \f1\rtlch\lang5121 10\f0\ltrch\lang1036 s infinite ease-in-out;\par
+        \}\par
+\par
+        @keyframes float \{\par
+            0%, \f1\rtlch\lang5121 100\f0\ltrch\lang1036 % \{ transform: translateY(\f1\rtlch\lang5121 0\f0\ltrch\lang1036 ); \}\par
+            50% \{ transform: translateY(-\f1\rtlch\lang5121 20\f0\ltrch\lang1036 px); \}\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'c7\'e1\'cd\'c7\'e6\'ed\'c9 \'c7\'e1\'d1\'c6\'ed\'d3\'ed\'c9\f0\ltrch\lang1036  */\par
+        .container \{\par
+            max-width: \f1\rtlch\lang5121 800\f0\ltrch\lang1036 px;\par
+            margin: \f1\rtlch\lang5121 0 \f0\ltrch\lang1036 auto;\par
+            padding: \f1\rtlch\lang5121 40\f0\ltrch\lang1036 px \f1\rtlch\lang5121 20\f0\ltrch\lang1036 px;\par
+            text-align: center;\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'c7\'e1\'de\'d3\'e3 \'c7\'e1\'d1\'c6\'ed\'d3\'ed\f0\ltrch\lang1036  (Hero) */\par
+        .hero \{\par
+            margin-bottom: \f1\rtlch\lang5121 60\f0\ltrch\lang1036 px;\par
+            animation: fadeIn \f1\rtlch\lang5121 2\f0\ltrch\lang1036 s ease-in;\par
+        \}\par
+\par
+        h\f1\rtlch\lang5121 1 \f0\ltrch\lang1036\{\par
+            font-size: \f1\rtlch\lang5121 3\f0\ltrch\lang1036 rem;\par
+            color: #d\f1\rtlch\lang5121 63384\f0\ltrch\lang1036 ; /* \f1\rtlch\lang5121\'e1\'e6\'e4 \'e6\'d1\'cf\'ed \'db\'c7\'e3\'de\f0\ltrch\lang1036  */\par
+            margin-bottom: \f1\rtlch\lang5121 10\f0\ltrch\lang1036 px;\par
+            font-weight: \f1\rtlch\lang5121 800\f0\ltrch\lang1036 ;\par
+        \}\par
+\par
+        .subtitle \{\par
+            font-size: \f1\rtlch\lang5121 1.5\f0\ltrch\lang1036 rem;\par
+            color: #\f1\rtlch\lang5121 6\f0\ltrch\lang1036 c\f1\rtlch\lang5121 757\f0\ltrch\lang1036 d;\par
+            font-weight: \f1\rtlch\lang5121 300\f0\ltrch\lang1036 ;\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'de\'d3\'e3 \'c7\'e1\'d1\'d3\'c7\'e1\'c9\f0\ltrch\lang1036  */\par
+        .message-box \{\par
+            background: rgba(\f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0.8\f0\ltrch\lang1036 );\par
+            backdrop-filter: blur(\f1\rtlch\lang5121 10\f0\ltrch\lang1036 px);\par
+            padding: \f1\rtlch\lang5121 40\f0\ltrch\lang1036 px;\par
+            border-radius: \f1\rtlch\lang5121 20\f0\ltrch\lang1036 px;\par
+            box-shadow: \f1\rtlch\lang5121 0 10\f0\ltrch\lang1036 px \f1\rtlch\lang5121 30\f0\ltrch\lang1036 px rgba(\f1\rtlch\lang5121 0\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0.05\f0\ltrch\lang1036 );\par
+            margin-bottom: \f1\rtlch\lang5121 40\f0\ltrch\lang1036 px;\par
+            border: \f1\rtlch\lang5121 1\f0\ltrch\lang1036 px solid rgba(\f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0.5\f0\ltrch\lang1036 );\par
+            position: relative;\par
+        \}\par
+\par
+        .message-box::before \{\par
+            content: '\f2\lang5121\ldblquote\f0\lang1036 ';\par
+            position: absolute;\par
+            top: -\f1\rtlch\lang5121 20\f0\ltrch\lang1036 px;\par
+            right: \f1\rtlch\lang5121 20\f0\ltrch\lang1036 px;\par
+            font-size: \f1\rtlch\lang5121 5\f0\ltrch\lang1036 rem;\par
+            color: #ffb\f1\rtlch\lang5121 6\f0\ltrch\lang1036 c\f1\rtlch\lang5121 1\f0\ltrch\lang1036 ;\par
+            font-family: serif;\par
+        \}\par
+\par
+        p \{\par
+            font-size: \f1\rtlch\lang5121 1.2\f0\ltrch\lang1036 rem;\par
+            margin-bottom: \f1\rtlch\lang5121 20\f0\ltrch\lang1036 px;\par
+        \}\par
+\par
+        .highlight \{\par
+            color: #d\f1\rtlch\lang5121 63384\f0\ltrch\lang1036 ;\par
+            font-weight: bold;\par
+            font-size: \f1\rtlch\lang5121 1.3\f0\ltrch\lang1036 rem;\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'c8\'d8\'c7\'de\'c7\'ca \'c7\'e1\'c3\'d3\'c8\'c7\'c8\f0\ltrch\lang1036  */\par
+        .reasons-grid \{\par
+            display: grid;\par
+            grid-template-columns: repeat(auto-fit, minmax(\f1\rtlch\lang5121 280\f0\ltrch\lang1036 px, \f1\rtlch\lang5121 1\f0\ltrch\lang1036 fr));\par
+            gap: \f1\rtlch\lang5121 20\f0\ltrch\lang1036 px;\par
+            margin-top: \f1\rtlch\lang5121 40\f0\ltrch\lang1036 px;\par
+        \}\par
+\par
+        .card \{\par
+            background: #fff;\par
+            padding: \f1\rtlch\lang5121 30\f0\ltrch\lang1036 px;\par
+            border-radius: \f1\rtlch\lang5121 15\f0\ltrch\lang1036 px;\par
+            box-shadow: \f1\rtlch\lang5121 0 5\f0\ltrch\lang1036 px \f1\rtlch\lang5121 15\f0\ltrch\lang1036 px rgba(\f1\rtlch\lang5121 0,0,0,0.05\f0\ltrch\lang1036 );\par
+            transition: transform \f1\rtlch\lang5121 0.3\f0\ltrch\lang1036 s ease;\par
+            border-bottom: \f1\rtlch\lang5121 4\f0\ltrch\lang1036 px solid #d\f1\rtlch\lang5121 63384\f0\ltrch\lang1036 ;\par
+        \}\par
+\par
+        .card:hover \{\par
+            transform: translateY(-\f1\rtlch\lang5121 10\f0\ltrch\lang1036 px);\par
+        \}\par
+\par
+        .icon \{\par
+            font-size: \f1\rtlch\lang5121 2.5\f0\ltrch\lang1036 rem;\par
+            margin-bottom: \f1\rtlch\lang5121 15\f0\ltrch\lang1036 px;\par
+            display: block;\par
+        \}\par
+\par
+        .card h\f1\rtlch\lang5121 3 \f0\ltrch\lang1036\{\par
+            margin-bottom: \f1\rtlch\lang5121 10\f0\ltrch\lang1036 px;\par
+            color: #\f1\rtlch\lang5121 333\f0\ltrch\lang1036 ;\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'c3\'e4\'ed\'e3\'ed\'d4\'e4 \'c7\'e1\'cf\'ce\'e6\'e1\f0\ltrch\lang1036  */\par
+        @keyframes fadeIn \{\par
+            from \{ opacity: \f1\rtlch\lang5121 0\f0\ltrch\lang1036 ; transform: translateY(\f1\rtlch\lang5121 20\f0\ltrch\lang1036 px); \}\par
+            to \{ opacity: \f1\rtlch\lang5121 1\f0\ltrch\lang1036 ; transform: translateY(\f1\rtlch\lang5121 0\f0\ltrch\lang1036 ); \}\par
+        \}\par
+\par
+        /* \f1\rtlch\lang5121\'e1\'e1\'cc\'e6\'c7\'e1\f0\ltrch\lang1036  */\par
+        @media (max-width: \f1\rtlch\lang5121 600\f0\ltrch\lang1036 px) \{\par
+            h\f1\rtlch\lang5121 1 \f0\ltrch\lang1036\{ font-size: \f1\rtlch\lang5121 2.2\f0\ltrch\lang1036 rem; \}\par
+            .message-box \{ padding: \f1\rtlch\lang5121 25\f0\ltrch\lang1036 px; \}\par
+        \}\par
+    </style>\par
+</head>\par
+<body>\par
+\par
+    <!-- \f1\rtlch\lang5121\'ce\'e1\'dd\'ed\'c9 \'c7\'e1\'c3\'d4\'df\'c7\'e1\f0\ltrch\lang1036  -->\par
+    <div class="bg-shapes">\par
+        <div class="shape" style="width: \f1\rtlch\lang5121 100\f0\ltrch\lang1036 px; height: \f1\rtlch\lang5121 100\f0\ltrch\lang1036 px; top: \f1\rtlch\lang5121 10\f0\ltrch\lang1036 %; left: \f1\rtlch\lang5121 10\f0\ltrch\lang1036 %; animation-delay: \f1\rtlch\lang5121 0\f0\ltrch\lang1036 s;"></div>\par
+        <div class="shape" style="width: \f1\rtlch\lang5121 150\f0\ltrch\lang1036 px; height: \f1\rtlch\lang5121 150\f0\ltrch\lang1036 px; top: \f1\rtlch\lang5121 70\f0\ltrch\lang1036 %; left: \f1\rtlch\lang5121 80\f0\ltrch\lang1036 %; animation-delay: \f1\rtlch\lang5121 2\f0\ltrch\lang1036 s;"></div>\par
+        <div class="shape" style="width: \f1\rtlch\lang5121 80\f0\ltrch\lang1036 px; height: \f1\rtlch\lang5121 80\f0\ltrch\lang1036 px; top: \f1\rtlch\lang5121 40\f0\ltrch\lang1036 %; left: \f1\rtlch\lang5121 40\f0\ltrch\lang1036 %; animation-delay: \f1\rtlch\lang5121 4\f0\ltrch\lang1036 s; background: rgba(\f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 255\f0\ltrch\lang1036 , \f1\rtlch\lang5121 0.5\f0\ltrch\lang1036 );"></div>\par
+    </div>\par
+\par
+    <div class="container">\par
+        \par
+        <!-- \f1\rtlch\lang5121\'c7\'e1\'e3\'de\'cf\'e3\'c9\f0\ltrch\lang1036  -->\par
+        <div class="hero">\par
+            <h\f1\rtlch\lang5121 1\f0\ltrch\lang1036 >\f1\rtlch\lang5121\'c5\'e1\'ec \'d5\'cf\'ed\'de\'ca\'ed \'c7\'e1\'db\'c7\'e1\'ed\'c9\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 1\f0\ltrch\lang1036 >\par
+            <div class="subtitle">\f1\rtlch\lang5121\'e4\'cf\'ec\f0\ltrch\lang1036 </div>\par
+        </div>\par
+\par
+        <!-- \f1\rtlch\lang5121\'c7\'e1\'d1\'d3\'c7\'e1\'c9 \'c7\'e1\'d1\'c6\'ed\'d3\'ed\'c9\f0\ltrch\lang1036  -->\par
+        <div class="message-box">\par
+            <p>\par
+                \f1\rtlch\lang5121\'dd\'ed \'da\'c7\'e1\'e3 \'e3\'e1\'ed\'c1 \'c8\'c7\'e1\'e6\'cc\'e6\'e5\'a1 \'e6\'cc\'cf\'ca\'f6 \'e3\'df\'c7\'e4\'c7\'f0 \'e3\'e3\'ed\'d2\'c7\'f0 \'dd\'ed \'de\'e1\'c8\'ed \'e1\'c7 \'ed\'d4\'db\'e1\'e5 \'c3\'cd\'cf \'db\'ed\'d1\'df\f0\ltrch\lang1036 .\par
+            </p>\par
+            <p>\par
+                \f1\rtlch\lang5121\'c3\'d1\'cf\'ca \'c3\'e4 \'c3\'df\'ca\'c8 \'e1\'df\'f6 \'e5\'d0\'e5 \'c7\'e1\'df\'e1\'e3\'c7\'ca \'e1\'ca\'da\'d1\'dd\'ed \'c3\'e4\'df\'f6 \'e1\'d3\'ca\'f6 \'e3\'cc\'d1\'cf \'d5\'cf\'ed\'de\'c9 \'da\'c7\'c8\'d1\'c9\'a1 \'c8\'e1 \'c3\'e4\'ca\'f6\f0\ltrch\lang1036  <span class="highlight">\f1\rtlch\lang5121\'c7\'e1\'da\'e4\'d5\'d1 \'c7\'e1\'c3\'e5\'e3\f0\ltrch\lang1036 </span> \f1\rtlch\lang5121\'dd\'ed \'cd\'ed\'c7\'ca\'ed\f0\ltrch\lang1036 .\par
+            </p>\par
+        </div>\par
+\par
+        <!-- \f1\rtlch\lang5121\'c8\'d8\'c7\'de\'c7\'ca \'c7\'e1\'d4\'df\'d1\f0\ltrch\lang1036  -->\par
+        <div class="reasons-grid">\par
+            <!-- \f1\rtlch\lang5121\'c8\'d8\'c7\'de\'c9 \'c7\'e1\'d3\'e4\'cf\f0\ltrch\lang1036  -->\par
+            <div class="card">\par
+                <span class="icon">\f3\lang5121\u-10179?\u-8479?\u-497?\f0\lang1033 </span>\par
+                <h3>\f1\rtlch\lang5121\'c3\'e4\'ca\'f6 \'d3\'e4\'cf\'ed \'c7\'e1\'e6\'cd\'ed\'cf\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                <p>\f1\rtlch\lang5121\'dd\'ed \'c3\'de\'d3\'ec \'c7\'e1\'e1\'cd\'d9\'c7\'ca\'a1 \'df\'e4\'ca\'f6 \'c7\'e1\'d5\'ce\'d1\'c9 \'c7\'e1\'ca\'ed \'c7\'da\'ca\'e3\'cf\'ca\'f5 \'da\'e1\'ed\'e5\'c7. \'da\'e4\'cf\'e3\'c7 \'d6\'c7\'de\'ca \'c8\'ed \'c7\'e1\'cf\'e4\'ed\'c7\'a1 \'df\'c7\'e4 \'e6\'cc\'e6\'cf\'df\'f6 \'df\'c7\'dd\'ed\'c7\'f0 \'e1\'c3\'e4 \'c3\'cc\'cf \'d8\'d1\'de\'c7\'f0 \'e1\'e1\'ce\'d1\'e6\'cc \'e3\'e4 \'c7\'e1\'d9\'e1\'c7\'e3\f0\ltrch\lang1036 .</p>\par
+            </div>\par
+\par
+            <!-- \f1\rtlch\lang5121\'c8\'d8\'c7\'de\'c9 \'c7\'e1\'d6\'cd\'df\f0\ltrch\lang1036  -->\par
+            <div class="card">\par
+                <span class="icon">\f4\lang5121\u-10179?\u-8702?\f0\lang1033 </span>\par
+                <h3>\f1\rtlch\lang5121\'c3\'e4\'ca\'f6 \'e3\'d1\'cc\'da \'d6\'cd\'df\'ca\'ed\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                <p>\f1\rtlch\lang5121\'d4\'df\'d1\'c7\'f0 \'e1\'c3\'e4\'df\'f6 \'ca\'e3\'e1\'df\'ed\'e4 \'d0\'e1\'df \'c7\'e1\'d3\'cd\'d1 \'c7\'e1\'d0\'ed \'ed\'cd\'e6\'e1 \'cf\'e3\'e6\'da\'ed \'c5\'e1\'ec \'c7\'c8\'ca\'d3\'c7\'e3\'c9. \'d1\'cf\'e6\'cf\'df\'a1 \'e6\'e4\'df\'c7\'ca\'df\'a1 \'e6\'cd\'ca\'ec \'d8\'d1\'ed\'de\'ca\'df \'dd\'ed \'c7\'e1\'cd\'cf\'ed\'cb \'e5\'ed \'c7\'e1\'cf\'e6\'c7\'c1 \'e1\'c3\'ed\'c7\'e3\'ed \'c7\'e1\'cd\'d2\'ed\'e4\'c9\f0\ltrch\lang1036 .</p>\par
+            </div>\par
+        </div>\par
+\par
+        <br><br>\par
+        <p style="font-size: \f1\rtlch\lang5121 0.9\f0\ltrch\lang1036 rem; color: \f1\rtlch\lang5121 #999\f0\ltrch\lang1036 ;">\f1\rtlch\lang5121\'d5\'f5\'e4\'da \'c8\'df\'e1 \'cd\'c8 \'e6\'ca\'de\'cf\'ed\'d1 \'e1\'df\'f6\f0\ltrch\lang1036 </p>\par
+    </div>\par
+\par
+</body>\par
+</html>\par
+```\lang12\par
+}
+ 
